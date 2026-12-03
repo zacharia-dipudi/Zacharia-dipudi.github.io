@@ -63,13 +63,13 @@ The logbook recorded the following challenges:
 
 ## 6. Reflection
 
-The Agile process helped me understand the importance of tracking work regularly and communicating progress with the team. The taskboard provided a visual way to identify completed activities, work in progress, and outstanding tasks.
+Working with the Agile process during the Laundry Pickup Pro project helped me understand how important it is to track tasks regularly, communicate progress, and work collaboratively as a team.
 
-The daily logbook entries also helped identify challenges early. For example, unclear requirements could lead to unnecessary work, while time constraints could affect the team's ability to meet deadlines.
+As the UI/UX Designer, my responsibility was to complete my design-related activities while keeping track of project progress and communicating with other team members. I also needed to ensure that my design work aligned with the project requirements and overall objectives.
 
-As the UI/UX Designer, I learned that good teamwork and communication are important because design activities depend on understanding the project requirements and coordinating with other team members.
+I used the taskboard to understand which activities were completed, in progress, or still outstanding. I also reviewed the daily logbook entries to understand challenges affecting the team's progress. For example, I learned that unclear requirements could result in unnecessary work, while time constraints could make it difficult to meet deadlines. The team also used multiple sprints to organise activities into smaller stages and monitor progress.
 
-The team used multiple sprints, allowing work to be organised into smaller stages. This made it easier to monitor progress and identify what needed attention next.
+This experience helped me understand the importance of regular progress tracking, teamwork, and effective communication. I learned that UI/UX design depends on understanding project requirements and coordinating with other team members. Breaking the project into smaller sprints also made it easier to monitor activities, identify challenges, and determine which tasks needed attention next. Overall, the Agile process improved my understanding of how teamwork and continuous progress monitoring contribute to successful project delivery.
 
 
 
