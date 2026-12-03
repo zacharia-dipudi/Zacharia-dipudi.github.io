@@ -33,35 +33,64 @@ This experience helped me understand that UI/UX design involves more than making
 
 ## 5. Evidence
 
-The original Agile Team Charter PDF is available here:
+The screenshots are available here:
+1
 
 ![Agile Team Charter](evidence/Screenshot%202026-12-03%20193307.png)
 
+2
+
 ![Agile Team Charter](evidence/Screenshot%202026-12-03%20193307.png)
+
+3
 
 ![Screenshot 2](evidence/Screenshot%202026-12-03%20193336.png)
 
+4
+
 ![Screenshot 3](evidence/Screenshot%202026-12-03%20193401.png)
+
+5
 
 ![Screenshot 4](evidence/Screenshot%202026-12-03%20193428.png)
 
+6
+
 ![Screenshot 5](evidence/Screenshot%202026-12-03%20193448.png)
+
+7
 
 ![Screenshot 6](evidence/Screenshot%202026-12-03%20193507.png)
 
+8
+
 ![Screenshot 7](evidence/Screenshot%202026-12-03%20193531.png)
+
+9
 
 ![Screenshot 8](evidence/Screenshot%202026-12-03%20193554.png)
 
+10
+
 ![Screenshot 9](evidence/Screenshot%202026-12-03%20193642.png)
+
+11
 
 ![Screenshot 10](evidence/Screenshot%202026-12-03%20193659.png)
 
+12
+
 ![Screenshot 11](evidence/Screenshot%202026-12-03%20193736.png)
+
+13
 
 ![Screenshot 12](evidence/Screenshot%202026-12-03%20193810.png)
 
+14
+
 ![Screenshot 13](evidence/Screenshot%202026-12-03%20193827.png)
+
+15
 
 ![Screenshot 14](evidence/Screenshot%202026-12-03%20193848.png)
 
