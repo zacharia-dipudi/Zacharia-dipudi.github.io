@@ -184,9 +184,13 @@ The screenshots show the interfaces presented by the application. They do not in
 
 ## Reflection
 
-Reviewing the application screens helps me understand how interface design supports a customer's journey. The booking process presents information in stages, allowing users to select pickup details, review the estimated cost, choose a payment method, and view a confirmation.
+Reviewing the Laundry Pickup and Drop-off Service application screens helped me understand how interface design supports a customer's journey when using an application.
 
-I learned the importance of clear navigation, understandable labels, visible costs, and feedback after a user action. I can use these observations to evaluate the design and identify areas for improvement. I will also connect this visual evidence to the relevant user stories and genuine project planning records in the rest of my portfolio.
+As the UI/UX Designer, my responsibility was to evaluate the application screens and understand whether the design made it easy for customers to complete tasks, such as booking a laundry collection and making payments.
+
+I reviewed the booking process and observed how information was presented in different stages. These included selecting pickup details, reviewing the estimated cost, choosing a payment method, and viewing the booking confirmation. I focused on important design elements such as clear navigation, understandable labels, visible costs, and feedback after users perform actions.
+
+This activity helped me understand how good interface design can make an application easier to use and improve the overall customer experience. I also learned how to identify areas where the design could be improved. In future, I will use these observations to evaluate my designs and connect the visual evidence to relevant user stories and project planning records in my portfolio
 
 ## 4. Evidence
 
