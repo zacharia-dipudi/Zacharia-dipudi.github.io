@@ -66,13 +66,13 @@ These activities relate to planning the user experience, designing application s
 
 ## 6. Reflection
 
-Reviewing the Product Backlog helped me understand how a project can be organised into smaller activities, from initial planning and research to interface design, prototyping and testing.
+Reviewing the Product Backlog helped me understand how the Laundry Pickup and Drop-off Service project was organised into smaller activities, from initial planning and research to interface design, prototyping, and testing.
 
-I also learned that the backlog is not limited to software development tasks. It includes research, requirements, documentation, presentations and other activities needed to move the project forward.
+As the UI/UX Designer, my responsibility was to understand the tasks related to interface design and how they contributed to the overall project. I needed to identify activities that would help transform the application requirements into a user-friendly design.
 
-From my UI/UX perspective, the wireframe, interface design and Figma prototype activities are particularly important because they help turn application requirements into a design that users can understand and navigate.
+I reviewed the Product Backlog and learned that it included more than just software development tasks. It also covered research, requirements gathering, documentation, presentations, and other activities required to complete the project. I paid particular attention to wireframing, interface design, and Figma prototyping because these activities helped translate user requirements into screens that customers could understand and navigate. I also used the Trello board to observe how tasks, deadlines, assignments, and checklist progress were organised and monitored.
 
-The Trello board made the team's activities visible and provided a way to monitor task dates, assignments and checklist progress.
+This experience helped me understand how the Product Backlog supports project organisation, task tracking, and teamwork. I also learned how important UI/UX activities are in ensuring that the application meets users' needs. The Trello board provided visibility into the team's progress and helped me understand the importance of completing assigned tasks within agreed timelines.
 
 
 ## 3. Product Backlog Evidence
