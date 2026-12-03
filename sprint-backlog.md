@@ -122,15 +122,13 @@ At the end of the sprint, the team should review the selected tasks and record w
 
 ## 5. Reflection
 
-The sprint board helped me understand how the team divided the Laundry Pickup Pro project into smaller activities across 10 sprints. The project started with problem definition, team planning, competitor analysis, and feasibility activities before moving towards wireframes, Figma prototyping, screen design, testing, documentation, and deployment.
+The sprint board helped me understand how the team divided the Laundry Pickup Pro project into smaller activities across 10 sprints. The project started with problem definition, team planning, competitor analysis, and feasibility activities before progressing to wireframes, Figma prototyping, screen design, testing, documentation, and deployment.
 
-As the UI/UX Designer, the activities involving low-fidelity wireframes, interactive Figma prototyping, prototype testing, prototype demonstration, and screen design are particularly relevant to my role.
+As the UI/UX Designer, my responsibility was to contribute to the design process by focusing on activities that would improve the application's appearance, usability, and navigation. I needed to understand how design tasks fitted into the different project sprints.
 
-I learned that design is an ongoing process that requires planning, testing, reviewing, and improving. The sprint board also helped the team monitor assigned activities, deadlines, and checklist progress.
+I reviewed the sprint board and identified activities that were particularly relevant to my role, including low-fidelity wireframes, interactive Figma prototyping, prototype testing, prototype demonstrations, and screen design. I also monitored how tasks were assigned, how deadlines were managed, and how checklist progress was tracked. For example, I observed that the debugging task in Sprint 9 showed checklist progress of 3/5, meaning some activities were still outstanding in the screenshot.
 
-One important lesson was that tasks need to be monitored regularly. For example, the debugging task in Sprint 9 showed a checklist progress of 3/5, indicating that some checklist items were still outstanding in the screenshot.
-
-Overall, using the sprint board made project activities more visible and helped the team organise its work throughout the development process.
+This experience helped me understand that design is an ongoing process that requires planning, testing, reviewing, and improving. I also learned the importance of regularly monitoring tasks to ensure that outstanding activities are completed. Overall, using the sprint board improved my understanding of Agile project management and showed me how organising work into sprints helps the team monitor progress and work towards completing the project successfully.
 
 
 ## 6. Evidence
