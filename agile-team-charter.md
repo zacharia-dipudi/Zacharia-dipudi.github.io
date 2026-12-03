@@ -37,7 +37,35 @@ The original Agile Team Charter PDF is available here:
 
 ![Agile Team Charter](evidence/Screenshot%202026-12-03%20193307.png)
 
-[View the Agile Team Charter PDF](Agile%20Team%20Charter.pdf)
+![Agile Team Charter](evidence/Screenshot%202026-12-03%20193307.png)
 
-The PDF contains the team's original charter, including the project purpose, member roles, communication agreements, risks, milestones and team commitment.
+![Screenshot 2](evidence/Screenshot%202026-12-03%20193336.png)
+
+![Screenshot 3](evidence/Screenshot%202026-12-03%20193401.png)
+
+![Screenshot 4](evidence/Screenshot%202026-12-03%20193428.png)
+
+![Screenshot 5](evidence/Screenshot%202026-12-03%20193448.png)
+
+![Screenshot 6](evidence/Screenshot%202026-12-03%20193507.png)
+
+![Screenshot 7](evidence/Screenshot%202026-12-03%20193531.png)
+
+![Screenshot 8](evidence/Screenshot%202026-12-03%20193554.png)
+
+![Screenshot 9](evidence/Screenshot%202026-12-03%20193642.png)
+
+![Screenshot 10](evidence/Screenshot%202026-12-03%20193659.png)
+
+![Screenshot 11](evidence/Screenshot%202026-12-03%20193736.png)
+
+![Screenshot 12](evidence/Screenshot%202026-12-03%20193810.png)
+
+![Screenshot 13](evidence/Screenshot%202026-12-03%20193827.png)
+
+![Screenshot 14](evidence/Screenshot%202026-12-03%20193848.png)
+
+
+
+
 
