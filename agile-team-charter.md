@@ -35,7 +35,7 @@ This experience helped me understand that UI/UX design involves more than making
 
 The original Agile Team Charter PDF is available here:
 
-evidence/Screenshot 2026-12-03 193307.png
+(evidence/Screenshot 2026-12-03 193307.png)
 
 [View the Agile Team Charter PDF](Agile%20Team%20Charter.pdf)
 
