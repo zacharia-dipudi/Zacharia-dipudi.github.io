@@ -133,7 +133,106 @@ Ward 6 Councillor, Kagiso Ward 6
 
 ## WIL Projects Portfolio
 
-- [Agile Team Charter](agile-team-charter.md)
+# Agile Team Charter
+
+## 1. Project Overview
+
+**Module:** PRP372S – Project Presentation  
+**Project:** Laundry Pick-up and Drop-off Service  
+**Class:** Group 3D  
+**Charter Date:** 4 May 2026
+
+The purpose of this project is to develop a convenient and affordable laundry pick-up and drop-off service for residents in Maitland, Observatory and Woodstock. The proposed service aims to help working adults, elderly residents and people living in apartments without laundry facilities.
+
+## 2. Evidence of Learning
+
+Our Agile Team Charter documents the team's purpose, vision, project goals, member roles, working agreements, communication channels, decision-making process, Definition of Done, core values, risks, constraints and project milestones.
+
+The charter also explains how the team plans to use Agile practices, including daily stand-ups, weekly planning, reviews and retrospectives.
+
+## 3. My Role and Contribution
+
+My assigned role in the team was **UI/UX Designer**. My responsibilities included planning the application's screens, considering how users would navigate the application, and helping ensure that the interface would be understandable and easy to use.
+
+This role helped me understand the importance of considering user needs before implementing the system.
+
+## 4. Personal Reflection
+
+Working on the Agile Team Charter for the Laundry Pickup and Drop-off Service project helped me understand the importance of teamwork, planning, and communication when developing a successful application. The project required team members to work together, understand their responsibilities, and follow agreed ways of working.
+
+As the UI/UX Designer, my responsibility was to focus on creating an application that was simple, user-friendly, accessible, and easy to navigate. I needed to consider the needs of different users, such as busy working adults, elderly residents, and people without laundry facilities, to ensure the application provided a good user experience.
+
+I focused on understanding how users would interact with the application and the importance of planning the interface and navigation before development began. I also recognised the importance of having clear team roles, working agreements, and communication methods. The team charter helped establish expectations for sharing information, managing challenges, making decisions, and working towards our project goals.
+
+This experience helped me understand that UI/UX design involves more than making screens visually attractive. It requires understanding users' needs and ensuring they can complete tasks without confusion. I also learned that good communication and collaboration are important because design decisions can affect development and testing. One area I want to improve is creating effective wireframes, planning user journeys, and applying usability principles. In future projects, I would also like to collect feedback from potential users before development begins to improve my designs. Overall, this experience strengthened my understanding of the UI/UX Designer role and the importance of creating practical, accessible, and user-centred applications
+
+## 5. Evidence
+
+The screenshots are available here:
+1
+
+![Agile Team Charter](evidence/Screenshot%202026-12-03%20193307.png)
+
+2
+
+![Agile Team Charter](evidence/Screenshot%202026-12-03%20193307.png)
+
+3
+
+![Screenshot 2](evidence/Screenshot%202026-12-03%20193336.png)
+
+4
+
+![Screenshot 3](evidence/Screenshot%202026-12-03%20193401.png)
+
+5
+
+![Screenshot 4](evidence/Screenshot%202026-12-03%20193428.png)
+
+6
+
+![Screenshot 5](evidence/Screenshot%202026-12-03%20193448.png)
+
+7
+
+![Screenshot 6](evidence/Screenshot%202026-12-03%20193507.png)
+
+8
+
+![Screenshot 7](evidence/Screenshot%202026-12-03%20193531.png)
+
+9
+
+![Screenshot 8](evidence/Screenshot%202026-12-03%20193554.png)
+
+10
+
+![Screenshot 9](evidence/Screenshot%202026-12-03%20193642.png)
+
+11
+
+![Screenshot 10](evidence/Screenshot%202026-12-03%20193659.png)
+
+12
+
+![Screenshot 11](evidence/Screenshot%202026-12-03%20193736.png)
+
+13
+
+![Screenshot 12](evidence/Screenshot%202026-12-03%20193810.png)
+
+14
+
+![Screenshot 13](evidence/Screenshot%202026-12-03%20193827.png)
+
+15
+
+![Screenshot 14](evidence/Screenshot%202026-12-03%20193848.png)
+
+
+
+
+
    - [User Stories and Tasks](user-stories-and-tasks.md)
     - [Product Backlog](product-backlog.md)
       - [Sprint Backlog](sprint-backlog.md)
