@@ -235,9 +235,7 @@ The screenshots are available here:
 
 
 
-
-
-  # User Stories and Tasks
+ # User Stories and Tasks
 
 ## Project Overview
 
